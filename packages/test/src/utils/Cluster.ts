@@ -89,7 +89,7 @@ const createNodes = (
           `EVENTSTORE_GOSSIP_SEED=${ipAddresses
             .reduce<string[]>(
               (acc, { ipv4_address: ip }) =>
-                ip === ipv4_address ? acc : [...acc, `${ip}:2113`],
+                ip === ipv4_address ? acc : [...acc, `${ip}:1112`],
               []
             )
             .join(",")}`,
