@@ -23,7 +23,7 @@
   "homepage": "https://github.com/TrogonStack/TrogonEventStore-Client-NodeJS",
   "devDependencies": {
     "@tsconfig/node18": "^18.2.4",
-    "@types/node": "18.19.76",
+    "@types/node": "26.6.11",
     "@types/semver": "^7.7.0",
     "@typescript-eslint/eslint-plugin": "^8.10.0",
     "@typescript-eslint/parser": "^8.10.0",
