@@ -20,8 +20,9 @@
       "include-v-in-tag": true,
       "tag-separator": "@",
       "pull-request-title-pattern": "chore${scope}: release${component} ${version}",
-      "bump-minor-pre-major": false,
-      "bump-patch-for-minor-pre-major": false
+      "bump-minor-pre-major": true,
+      "bump-patch-for-minor-pre-major": false,
+      "initial-version": "0.0.1"
     },
     "packages/opentelemetry": {
       "release-type": "node",
@@ -31,8 +32,10 @@
       "include-v-in-tag": true,
       "tag-separator": "@",
       "pull-request-title-pattern": "chore${scope}: release${component} ${version}",
-      "bump-minor-pre-major": false,
-      "bump-patch-for-minor-pre-major": false
+      "bump-minor-pre-major": true,
+      "bump-patch-for-minor-pre-major": false,
+      "initial-version": "0.0.1"
     }
-  }
+  },
+  "bump-minor-pre-major": true
 }
