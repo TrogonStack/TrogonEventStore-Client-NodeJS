@@ -722,7 +722,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@grpc/grpc-js@npm:^1.14.3, @grpc/grpc-js@npm:^1.7.1":
+"@grpc/grpc-js@npm:^1.14.6":
+  version: 1.14.6
+  resolution: "@grpc/grpc-js@npm:1.14.6"
+  dependencies:
+    "@grpc/proto-loader": "npm:^0.8.0"
+    "@js-sdsl/ordered-map": "npm:^4.4.2"
+  checksum: 10c0/13aab26913ef9eb7723df5586700c3a32d8cbea1fb6867e7e42fa4748fabb378c302a61da7fcf01493cc8de36c9738db2caaa3eacf2b2e670b4dd79acd891ad3
+  languageName: node
+  linkType: hard
+
+"@grpc/grpc-js@npm:^1.7.1":
   version: 1.14.3
   resolution: "@grpc/grpc-js@npm:1.14.3"
   dependencies:
@@ -1738,7 +1748,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@trogonstack/trogon-eventstore-client@workspace:packages/db-client"
   dependencies:
-    "@grpc/grpc-js": "npm:^1.14.3"
+    "@grpc/grpc-js": "npm:^1.14.6"
     "@types/debug": "npm:^4.1.12"
     "@types/google-protobuf": "npm:^3.15.12"
     "@types/node": "npm:^22.10.2"
@@ -10285,7 +10295,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "test@workspace:packages/test"
   dependencies:
-    "@grpc/grpc-js": "npm:^1.14.3"
+    "@grpc/grpc-js": "npm:^1.14.6"
     "@opentelemetry/api": "npm:^1.9.0"
     "@opentelemetry/exporter-trace-otlp-grpc": "npm:^0.51.1"
     "@opentelemetry/instrumentation": "npm:^0.56.0"
